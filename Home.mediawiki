@@ -71,7 +71,7 @@ There is also a button in the TvTunes settings that will do this for you.
 <br />
 
 == NFO File Support ==
-The themes for TvTunes to play can also be configured via a "tvtunes.nfo" file. This file should take the following format:
+The themes for TvTunes to play can also be configured via a "tvtunes.nfo" file (Located in the same directory as the video the theme is for). This file should take the following format:
 
 <source lang="xml">
 <tvtunes>
