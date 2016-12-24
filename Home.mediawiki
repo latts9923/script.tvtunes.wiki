@@ -242,6 +242,8 @@ This section details all the settings options for TvTunes
 ::Only valid when "Play Video Themes First" is set, will play the video theme first, then if there is also an audio theme, will keep repeating just the audio theme
 :'''Block Refresh Rate Change'''
 ::If you have the setting to "Adjust display refresh rate to match video" enabled, then this setting will ignore that setting when playing video themes
+:'''Use Trailer Video If No Theme Available'''
+::Will use any trailer files available as video themes if there is no theme already present
 :<u>'''''Startup'''''</u>
 ::
 :'''Reset Volume On Startup'''
