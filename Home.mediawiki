@@ -215,7 +215,7 @@ This section details all the settings options for TvTunes
 :'''Show TvTunes On Context Menu'''
 ::If the TvTunes menu item should be shown on the context menu to allow the download of a theme directly from a given video item 
 :'''Use Local Theme Library'''
-::Allows a local Theme Library to be selected but giving the location.
+::Allows a local Theme Library to be selected by giving the location.
 :<u>'''''Operations'''''</u>
 ::
 :'''Browse Themes'''
