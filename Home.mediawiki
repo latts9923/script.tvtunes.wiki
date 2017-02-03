@@ -223,7 +223,9 @@ This section details all the settings options for TvTunes
 :'''Update advancedsettings.xml File'''
 ::Will update (or create if it does not already exist) the advancedsettings.xml file so that your theme files are not accidentally read into the library and incorrectly detected as actual Movies or TV Shows
 :'''Update Confluence Skin'''
-::Adds a TvTunes button to the Video Information dialog
+::Adds a TvTunes button to the Video Information dialog for Confluence
+:'''Update Estuary Skin'''
+::Adds a TvTunes button to the Video Information dialog for Estuary
 |}
 
 === File System ===
