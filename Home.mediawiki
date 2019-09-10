@@ -3,41 +3,6 @@
 == Introduction ==
 You can install this addon from: [https://www.urepo.org URepo Repository]
 <br />
-== Downloading Themes ==
-You can use TvTunes to download themes for you using one of the following methods:
-* Using the TvTunes Context Menu when on a given TV Show or Movie
-* Using the Theme Browser
-* Using the TvTunes button on the Video Information page (If your skin supported this)
-<br />
-TvTunes has the ability to retrieve themes from the web for a given TV Show, Movie or Music Video. The websites currently supported are:
-* TvTunes Theme Library
-* [https://support.plex.tv/hc/en-us/articles/201178657-Current-TV-Themes Plex TV Themes]
-* [http://www.televisiontunes.com televisiontunes.com]
-* [http://www.soundcloud.com soundcloud.com]
-* [http://en.goear.com goear.com]
-TvTunes will search for two specific terms (&lt;title> and &lt;originaltitle> of the video) and will try and automatically filter the results in order to display only the best matches. If you wish to view the un-filtered version of results, then you can make use of the "Manual Search" option within TvTunes.
-
-<small>Obs: As it searches, TvTunes will show a progress bar; please be patient since sometimes the results to be filtered are in the magnitude of thousands.</small>
-
-=== Understanding the Entries List ===
-==== Prioritisation of the entries ====
-The priorities in which the filtered results are shown on the entries list are:
-* priority 1 = '''<big>*</big>''' (full match: most accurate match in relation to TvTunes' pre-defined soundtrack music tags/appendixes)
-* priority 2 = '''<big>~</big>''' (album only match: only the album name (not the artist) contains one of the search terms)
-* priority 3 = '''<big>+</big>''' (title only match: only the track title contains one of the search terms)
-* priority 4 = &nbsp;&nbsp;''' ''' (everything else: all which was filtered out)
-
-<small>Obs: priority 2 is currently only applicable to Goear retrieved results.</small>
-==== Tags & Separators ====
-Entries from each scraper are listed using their available tag identifiers (in angled brackets) and separators (in blue), in the following order (identifiers are not always available or properly tagged at the source):
-* Televisiontunes: ''&lt;title name>'' ''<small>e.g., Jaws</small>''
-* Soundcloud: ''&lt;title name>'' '''['''''hh:mm:ss''''']''' '''|''' ''<small>e.g., Jaws Theme Song [00:02:16]</small>''
-* Goear: ''&lt;title name>'' '''/''' ''&lt;artist name>'' '''['''''mm:ss''''']''' '''('''''###kbps''''')''' '''|''' ''<small>e.g., Jaws Overture / John Williams [2:55] (320kbps)</small>''
-
-==== International characters ====
-People from all over the world share their themes and hence many different languages are used to tag them. If some of these tags had special characters not compatible with certain Kodi fonts, you would see blank spaces instead. If this happened to you (1<sup>st</sup> item below), all you have to do is switch to a font such as 'arial base' (2<sup>nd</sup> item below) and you will see the missing content.
-<br />
-
 == Theme Browser ==
 The "Theme Browser" enables you to look at which Movies/TV Shows/Music Videos already have themes available for. You can listen to them as it gives you the ability to download new themes. You can load the theme browser in the following ways:
 
