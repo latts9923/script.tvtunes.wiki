@@ -155,43 +155,6 @@ This section details all the settings options for TvTunes
 ::Only play the given amount of a track before moving to the next track
 |}
 
-=== Download ===
-{| border="0"
-|- valign=top
-|
-:'''Enable Theme Library'''
-::Enables the TvTunes Theme Library
-:'''- Load Registration File'''
-::Loads the registration file that allows access to the TvTunes Theme Library
-:'''Automatically Download Theme If'''
-::* ''Never'' - Always prompt the user to select the theme to use
-::* ''Only Single Entry Found'' - Download automatically if there is only one theme found
-::* ''Priority 1 (*) Entry Found'' - Download automatically if there is a priority 1 theme found
-::* ''Priority 1 (*)or Priority 2 (~) Entry Found'' - Download automatically if there is a priority 1 or 2 theme found
-:'''- Show Selection Dialog If Auto Match Fails'''
-::If no automatic match found, prompt the user for a selection (otherwise skip it)
-:'''Always add additional themes (no overwrite)'''
-::Will not overwrite additional themes, instead it will add to the existing list of themes
-:'''Show the TvTunes button on the Video Info screen'''
-::Enables the Download TvTunes button on the Video Information screen so that you can download themes on a per Movie/TV Show basis
-:'''Default Theme Search Source'''
-::Select the web site to search in order to retrieve themes, default value is "All Sites" 
-:'''Show TvTunes On Context Menu'''
-::If the TvTunes menu item should be shown on the context menu to allow the download of a theme directly from a given video item 
-:'''Use Local Theme Library'''
-::Allows a local Theme Library to be selected by giving the location.
-:<u>'''''Operations'''''</u>
-::
-:'''Browse Themes'''
-::Will load the theme browser plugin to allow you to look for themes for your entire library
-:'''Update advancedsettings.xml File'''
-::Will update (or create if it does not already exist) the advancedsettings.xml file so that your theme files are not accidentally read into the library and incorrectly detected as actual Movies or TV Shows
-:'''Update Confluence Skin'''
-::Adds a TvTunes button to the Video Information dialog for Confluence
-:'''Update Estuary Skin'''
-::Adds a TvTunes button to the Video Information dialog for Estuary
-|}
-
 === File System ===
 {| border="0"
 |- valign=top
@@ -227,26 +190,9 @@ This section details all the settings options for TvTunes
 <br />
 
 == Skins And Addon Customisations ==
-No skin changes are required in order to use TvTunes, however some skins have added additional changes to help trigger the downloading of themes (Such as a TvTunes button on the Video Information Dialog)
+No skin changes are required in order to use TvTunes.
 <br />
 The following information is aimed at skinners and show what the TvTunes changes in Confluence could be to add specific additional features.
-
-=== Adding A Download Button To Video Information ===
-If you wish to add a TvTunes theme download button to the Video Information dialog you will need to change DialogVideoInfo.xml. Add the following near the foot of the file after the last control statement:
-<source lang="xml">
-<control type="button" id="100">
-	<description>Fetch TvTunes stuff</description>
-	<include>ButtonInfoDialogsCommonValues</include>
-	<label>31127</label>
-	<onclick>RunScript(script.tvtunes,mode=solo)</onclick>
-	<visible>Skin.HasSetting(ActivateTvTunes) + System.HasAddon(script.tvtunes) + 
-	[Container.Content(TVShows) | Container.Content(movies) | Container.Content(musicvideos)] +
-	IsEmpty(Window(movieinformation).Property("TvTunes_HideVideoInfoButton"))</visible>
-</control>
-</source>
-::<small>'''''Location of XML files'''''
-::'''OS X:''' /Applications/Kodi.app/Contents/Resources/Kodi/addons/skin.confluence/720p
-::'''Windows 8.1:''' Program Files (x86)\Kodi\addons\skin.confluence\720p</small>
 
 === TvTunes Active Detection ===
 If a skin (or other Addon) wishes to work out if TvTunes is currently playing a theme (and maybe not show something if TvTunes is running), then a check can be made to see if the PlayingBackgroundMedia value is set: 
@@ -295,9 +241,6 @@ xbmcgui.Window( 12000 ).clearProperty( "TvTunesContinuePlaying" )
 
 == Known Issues ==
 There are currently the following known issue that can not currently be fixed, please do not raise an Issue for these, as there is currently nothing that can be done about this.
-
-=== Addon Selection ===
-In order for TvTunes to download themes via the Videos -> Add-on method, you must have the System setting for Video -> File lists -> "Default select action" set to "Play". With this set to the other values such as "Show Information" the addon will not even be called by Kodi. (Downloading via the Video Information Screen is unaffected by this setting)
 
 === Setting: Store tunes in a custom path ===
 There is an issue with storing all the themes in a custom path if you use TvTunes to play themes for both TV Shows and Movies. This can occur when you have a TV Show and a Movie with the same name, as it will store them in the same sub-directory. This is a legacy setting that has been in TvTunes a while, ideally the TV Shows and Movies would be stored in different location, however making this change now would break existing users.
