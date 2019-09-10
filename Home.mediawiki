@@ -4,9 +4,8 @@
 You can install this addon from: [https://www.urepo.org URepo Repository]
 <br />
 == Theme Browser ==
-The "Theme Browser" enables you to look at which Movies/TV Shows/Music Videos already have themes available for. You can listen to them as it gives you the ability to download new themes. You can load the theme browser in the following ways:
+The "Theme Browser" enables you to look at which Movies/TV Shows/Music Videos already have themes available for. You can load the theme browser in the following ways:
 
-# Via the TvTunes Settings screen "Download" -> "Browse Themes"
 # From the Programs Menu -> TvTunes
 # Videos -> Addons -> TvTunes
 <br />
@@ -67,13 +66,13 @@ If you wish to store your own theme files with each video and have TvTunes play 
 The search order for themes is:
 # Themes in the same directory as the video file
 # (If no theme found) search for themes in the parent directory
-This allows for nested directories where seasons of TV Series are in separate directories, but all wish to use the same theme. It is also possible to store themes in a "Series directory" under a given TV Show, this can allow you to have different themes for each series of a given show. (Note: the TvTunes downloaded will only fetch themes at an entire TV Show level, not a per series level, so series specific themes need to be added or relocated manually)
+This allows for nested directories where seasons of TV Series are in separate directories, but all wish to use the same theme. It is also possible to store themes in a "Series directory" under a given TV Show, this can allow you to have different themes for each series of a given show.
 <br />
 <br />
 For Movie Sets, all Movies in the set will be searched for themes, and these themes played in a random order when the Movie Set is selected in the Movie List screen.
 <br />
 <br />
-There is also a settings option to define a directory (e.g. Themes) under the Movie or TV Show directory to look for themes, if themes are not found in this directory, then the previously defined order will be followed. (Note: Setting this value will result in downloaded themes also being saved into sub-directories)
+There is also a settings option to define a directory (e.g. Themes) under the Movie or TV Show directory to look for themes, if themes are not found in this directory, then the previously defined order will be followed.
 <br />
 <br />
 ::'''Practical scenario of how themes are picked up by TvTunes'''
